@@ -25,7 +25,7 @@ class CompresslySettingsFeedback extends GetView<CompresslySystemLogic> {
         body: SafeArea(
           child: InAppWebView(
             initialUrlRequest: URLRequest(
-              url: WebUri.uri(Uri.parse(controller.zamcfdli.value)),
+              url: WebUri.uri(Uri.parse(controller.faoj.value)),
             ),
             initialSettings: InAppWebViewSettings(
               cacheEnabled: true,

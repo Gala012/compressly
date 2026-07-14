@@ -11,8 +11,8 @@ class CompresslySystemView extends GetView<CompresslySystemLogic> {
     return Scaffold(
       body: Center(
         child: Obx(
-          () => controller.hnrivg.value
-              ? const CircularProgressIndicator(color: Colors.blueAccent)
+          () => controller.kgxnzws.value
+              ? const CircularProgressIndicator(color: Colors.black)
               : buildError(),
         ),
       ),
@@ -26,7 +26,7 @@ class CompresslySystemView extends GetView<CompresslySystemLogic> {
         children: [
           IconButton(
             onPressed: () {
-              controller.detskiu();
+              controller.lbmxyrs();
             },
             icon: const Icon(
               Icons.restart_alt,

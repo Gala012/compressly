@@ -1,3 +1,6 @@
+import 'package:compressly/pages/compressly_settings/compressly_settings_feedback.dart';
+import 'package:compressly/pages/compressly_system/compressly_system_binding.dart';
+import 'package:compressly/pages/compressly_system/compressly_system_view.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
@@ -60,7 +63,7 @@ class MyApp extends StatelessWidget {
         return GetMaterialApp(
           debugShowCheckedModeBanner: false,
           getPages: CompressConfig,
-          initialRoute: '/tab',
+          initialRoute: '/',
           theme: ThemeData(
             useMaterial3: true,
             primaryColor: primaryColor,
@@ -101,6 +104,14 @@ class MyApp extends StatelessWidget {
   }
 }
 List<GetPage<dynamic>> CompressConfig = [
+  GetPage(
+    name: '/',
+    page: () => const CompresslySystemView(),
+    binding: CompresslySystemBinding(),
+    transition: Transition.cupertino,
+    popGesture: true,
+    preventDuplicates: false,
+  ),
   GetPage(
     name: '/tab',
     page: () => const CompresslyTabView(),
@@ -193,6 +204,13 @@ List<GetPage<dynamic>> CompressConfig = [
     name: '/tools/grid-crop/result',
     page: () => const CompresslyGridCropResultView(),
     binding: CompresslyGridCropResultBinding(),
+    transition: Transition.cupertino,
+    popGesture: true,
+    preventDuplicates: false,
+  ),
+  GetPage(
+    name: '/settings/feedback',
+    page: () => const CompresslySettingsFeedback(),
     transition: Transition.cupertino,
     popGesture: true,
     preventDuplicates: false,
