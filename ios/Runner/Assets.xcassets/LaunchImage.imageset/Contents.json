@@ -1,17 +1,17 @@
 {
   "images" : [
     {
-      "filename" : "2026-07-14 15.56.51.jpg",
+      "filename" : "label.png",
       "idiom" : "universal",
       "scale" : "1x"
     },
     {
-      "filename" : "2026-07-14 15.56.51 1.jpg",
+      "filename" : "label 1.png",
       "idiom" : "universal",
       "scale" : "2x"
     },
     {
-      "filename" : "2026-07-14 15.56.51 2.jpg",
+      "filename" : "label 2.png",
       "idiom" : "universal",
       "scale" : "3x"
     }
